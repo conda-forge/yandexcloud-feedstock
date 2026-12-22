@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: yandexcloud
-  version: "0.419.0"
+  version: "0.421.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/yandexcloud-${{ version }}.tar.gz
-  sha256: 193c86666fbdf58e0afe78fe47c4e9d01bdfa7e14c3e3d4b77e638925466cb88
+  sha256: 33a37bcd82e6796f8571519a4eeea8e1ded5d26c15c6546fea05408d3f8e9eb4
 
 build:
   number: 0
